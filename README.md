@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DevPortfolio
 
-## Getting Started
+Portfólio pessoal desenvolvido com Next.js, apresentando habilidades técnicas, projetos e informações profissionais de forma moderna e responsiva.
 
-First, run the development server:
+## 🚀 Tecnologias Utilizadas
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### Core
+- **[Next.js 16.1.1](https://nextjs.org/)** - Framework React para produção
+- **[React 19.2.3](https://react.dev/)** - Biblioteca JavaScript para interfaces
+- **[TypeScript 5.9.3](https://www.typescriptlang.org/)** - Superset JavaScript com tipagem estática
+
+### Estilização
+- **[Tailwind CSS 4](https://tailwindcss.com/)** - Framework CSS utility-first
+- **[PostCSS](https://postcss.org/)** - Ferramenta para transformar CSS
+- **[tw-animate-css](https://www.npmjs.com/package/tw-animate-css)** - Animações CSS para Tailwind
+
+### Internacionalização
+- **[next-intl 4.7.0](https://next-intl-docs.vercel.app/)** - Internacionalização para Next.js
+  - Suporte para Português (pt-BR) e Inglês (en)
+
+### Gerenciamento de Estado
+- **[Zustand 5.0.10](https://zustand-demo.pmnd.rs/)** - Biblioteca de gerenciamento de estado leve
+
+### UI Components
+- **[Radix UI](https://www.radix-ui.com/)** - Componentes acessíveis e sem estilo
+  - `@radix-ui/react-dropdown-menu` - Menu dropdown
+  - `@radix-ui/react-navigation-menu` - Menu de navegação
+  - `@radix-ui/react-separator` - Separador visual
+  - `@radix-ui/react-slot` - Componente Slot
+- **[shadcn/ui](https://ui.shadcn.com/)** - Componentes UI baseados em Radix UI
+- **[Lucide React](https://lucide.dev/)** - Biblioteca de ícones
+
+### Temas
+- **[next-themes 0.4.6](https://github.com/pacocoursey/next-themes)** - Suporte a tema dark/light com detecção automática do sistema
+
+### Utilitários
+- **[class-variance-authority](https://cva.style/)** - Gerenciamento de variantes de classes
+- **[clsx](https://github.com/lukeed/clsx)** - Utilitário para construir strings de classes
+- **[tailwind-merge](https://github.com/dcastil/tailwind-merge)** - Merge inteligente de classes Tailwind
+
+### Desenvolvimento
+- **[ESLint](https://eslint.org/)** - Linter para JavaScript/TypeScript
+- **[eslint-config-next](https://nextjs.org/docs/app/building-your-application/configuring/eslint)** - Configuração ESLint para Next.js
+
+## 📁 Estrutura do Projeto
+
+```
+devportfolio/
+├── public/                 # Arquivos estáticos
+│   └── images/            # Imagens do projeto
+├── src/
+│   ├── app/               # App Router do Next.js
+│   │   ├── layout.tsx    # Layout raiz
+│   │   ├── page.tsx      # Página principal
+│   │   └── globals.css   # Estilos globais
+│   ├── components/        # Componentes React
+│   │   ├── ui/           # Componentes UI reutilizáveis
+│   │   ├── skills/       # Componentes de habilidades
+│   │   └── interests/    # Componentes de interesses
+│   ├── lib/              # Utilitários e helpers
+│   ├── messages/         # Arquivos de tradução
+│   │   ├── pt-BR.json    # Traduções em português
+│   │   └── en.json       # Traduções em inglês
+│   ├── stores/           # Stores Zustand
+│   └── types/            # Definições TypeScript
+├── components.json        # Configuração shadcn/ui
+├── next.config.ts         # Configuração Next.js
+├── postcss.config.mjs     # Configuração PostCSS
+├── tsconfig.json         # Configuração TypeScript
+└── package.json          # Dependências do projeto
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Funcionalidades
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- ✅ **Design Responsivo** - Adaptável a diferentes tamanhos de tela
+- ✅ **Tema Dark/Light** - Alternância entre temas com detecção automática do sistema
+- ✅ **Internacionalização** - Suporte para Português e Inglês
+- ✅ **Seções do Portfólio**:
+  - Hero/Introdução
+  - Sobre Mim
+  - Habilidades Técnicas
+  - Interesses
+  - Contato
+  - Footer
+- ✅ **Componentes Acessíveis** - Baseados em Radix UI
+- ✅ **Otimização de Performance** - Next.js com otimizações automáticas
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Instalação e Uso
 
-## Learn More
+### Pré-requisitos
 
-To learn more about Next.js, take a look at the following resources:
+- Node.js 18+ 
+- pnpm (ou npm/yarn)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🌐 Internacionalização
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+O projeto utiliza `next-intl` para suportar múltiplos idiomas. As traduções estão localizadas em:
+- `src/messages/pt-BR.json` - Português (Brasil)
+- `src/messages/en.json` - Inglês
 
-## Deploy on Vercel
+O idioma é gerenciado através de uma store Zustand (`src/stores/locale-store.ts`).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎯 Próximos Passos
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Adicionar seção de projetos
+- [ ] Implementar animações mais elaboradas
+- [ ] Adicionar mais idiomas
+- [ ] Otimizar imagens e assets
+- [ ] Implementar testes
+
+## 📄 Licença
+
+Este projeto é privado e pessoal.
+
+---
+
+Desenvolvido com ❤️ usando Next.js e TypeScript

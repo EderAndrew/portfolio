@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "greeting": "Hi, I'm Eder Andrew",
+    "title": "Full Stack Web Developer",
+    "description": "Passionate about creating amazing digital experiences. Specialized in building modern, scalable, and high-performance web applications from frontend to backend.",
+    "mail": "Get in touch"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I am a full stack developer with over 6 years of experience building complete web solutions. I have strong expertise in both frontend and backend development, always striving for best practices and modern technologies.",
+    "approach": "My approach is user-centered, focusing on creating intuitive interfaces and smooth user experiences, while building robust and scalable architectures behind the scenes.",
+    "learning": "I believe in continuous learning and enjoy exploring new technologies and frameworks to solve complex problems in an elegant and efficient way."
+  },
+  "skills": {
+    "title": "Technical Skills"
+  },
+  "interests": {
+    "title": "Interests"
+  },
+  "contact": {
+    "title": "Let's Work Together?",
+    "description": "I am always open to new projects and opportunities. If you have an idea or just want to talk, feel free to get in touch!",
+    "mail": "Send Email"
+  },
+  "footer": {
+    "copyright": "© 2026 Eder Andrew. All rights reserved."
+  }
+}

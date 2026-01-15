@@ -1,5 +1,10 @@
 packages:
   - .
+
 ignoredBuiltDependencies:
+  - '@swc/core'
   - sharp
   - unrs-resolver
+
+onlyBuiltDependencies:
+  - '@parcel/watcher'
