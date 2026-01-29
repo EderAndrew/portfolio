@@ -17,6 +17,10 @@
   "interests": {
     "title": "Interests"
   },
+  "projects": {
+    "title": "Projects",
+    "description": "Check out the projects I'm developing."
+  },
   "contact": {
     "title": "Let's Work Together?",
     "description": "I am always open to new projects and opportunities. If you have an idea or just want to talk, feel free to get in touch!",
